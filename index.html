@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <script>
+    /* Apply saved or system theme before first paint to avoid a flash */
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-bs-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>Merceline Ndede - ICT Professional &amp; Frontend Developer</title>
+  <meta name="description" content="Portfolio of Merceline Ndede, an ICT graduate and IT support professional from Mombasa, Kenya, currently training in frontend web development with HTML, CSS, JavaScript, Git and GitHub.">
+  <meta name="keywords" content="Merceline Ndede, ICT professional, frontend developer, IT support, HTML, CSS, JavaScript, Git, GitHub, Mombasa, Kenya">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png?v=2" rel="icon">
+  <link href="assets/img/apple-touch-icon.png?v=2" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Quicksand:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+      </a>
+
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle dark mode">
+        <i class="bi bi-moon-stars-fill"></i>
+      </button>
+
+      <nav id="navmenu" class="navmenu">
+
+        <div class="profile-img">
+          <img src="assets/img/profile/profile-square-1.webp" alt="Merceline Ndede" class="img-fluid rounded-circle">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center active">
+          <img src="assets/img/logo-light.png" alt="Merceline Ndede logo" class="site-logo">
+        </a>
+
+        <div class="social-links text-center">
+          <a href="https://github.com/ndedecodes" class="github" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" class="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li class="dropdown"><a href="#"><span>More</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#skills">Certifications</a></li>
+              <li class="dropdown"><a href="#"><span>Connect</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="https://github.com/ndedecodes" target="_blank" rel="noopener">GitHub</a></li>
+                  <li><a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" target="_blank" rel="noopener">LinkedIn</a></li>
+                  <li><a href="mailto:mercelinendede@gmail.com">Email</a></li>
+                  <li><a href="tel:+254704219473">Phone</a></li>
+                  <li><a href="assets/Merceline_Ndede_ATS_CV.pdf" download>Download CV</a></li>
+                </ul>
+              </li>
+              <li><a href="#testimonials">Referees</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container">
+        <div class="row g-0 align-items-center">
+
+          <div class="col-lg-6 hero-content" data-aos="fade-right" data-aos-delay="100">
+            <div class="content-wrapper">
+              <h1 class="hero-title">I'm an <span class="typed" data-typed-items="ICT Professional, Frontend Developer, IT Support Specialist"></span></h1>
+              <p class="lead">ICT graduate from Mombasa, Kenya, combining hands-on IT support experience with frontend development skills built on HTML5, CSS3, JavaScript, Git and GitHub. Currently training in the CodeHack for Beginners programme at Pwani Teknowgalz.</p>
+
+              <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-item">
+                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="2">0</span>
+                  <span class="stat-label">Frontend Projects</span>
+                </div>
+                <div class="stat-item">
+                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="20" data-purecounter-duration="2">0</span>
+                  <span class="stat-label">Workstations Patched &amp; Scanned (20+)</span>
+                </div>
+                <div class="stat-item">
+                  <span class="purecounter" data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="2">0</span>
+                  <span class="stat-label">Professional Certifications</span>
+                </div>
+              </div>
+
+              <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+                <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+              </div>
+
+              <div class="social-links" data-aos="fade-up" data-aos-delay="400">
+                <a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/ndedecodes" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 hero-image" data-aos="fade-left" data-aos-delay="200">
+            <div class="image-container">
+              <div class="floating-elements">
+                <div class="floating-card card-1" data-aos="zoom-in" data-aos-delay="300">
+                  <i class="bi bi-headset"></i>
+                  <span>IT Support</span>
+                </div>
+                <div class="floating-card card-2" data-aos="zoom-in" data-aos-delay="400">
+                  <i class="bi bi-code-slash"></i>
+                  <span>Frontend Dev</span>
+                </div>
+                <div class="floating-card card-3" data-aos="zoom-in" data-aos-delay="500">
+                  <i class="bi bi-hdd-network"></i>
+                  <span>Systems &amp; Networks</span>
+                </div>
+              </div>
+              <img src="assets/img/profile/profile-square-1.webp" alt="Merceline Ndede" class="img-fluid hero-main-image">
+              <div class="image-overlay"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>About</h2>
+        <p>ICT graduate and IT professional from Mombasa, Kenya</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center">
+
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="profile-image-wrapper">
+              <div class="profile-image">
+                <img src="assets/img/profile/profile-square-1.webp" alt="Merceline Ndede" class="img-fluid">
+              </div>
+              <div class="signature-section">
+                <span class="signature-text">Merceline Ndede</span>
+                <p class="quote">Combining IT support strengths with frontend development.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="about-content">
+              <div class="intro">
+                <h2>Hi, I'm Merceline - ICT Professional &amp; Frontend Developer</h2>
+                <p>ICT graduate and IT professional with practical experience supporting end users and maintaining workplace IT systems during an IT attachment at SGS Kenya Limited. Experienced in hardware and software troubleshooting, workstation setup, Windows support, basic network troubleshooting, preventive maintenance, asset tracking and technical documentation. Currently advancing frontend web development skills through the CodeHack for Beginners programme at Pwani Teknowgalz, building responsive, user-friendly websites with HTML5, CSS3, JavaScript, Git and GitHub. Seeking opportunities that combine IT support strengths with frontend development and collaborative software teams.</p>
+              </div>
+
+              <div class="skills-grid">
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="400">
+                  <div class="skill-icon">
+                    <i class="bi bi-headset"></i>
+                  </div>
+                  <h4>IT Support</h4>
+                  <p>End-user support, hardware and software troubleshooting, Windows support</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="450">
+                  <div class="skill-icon">
+                    <i class="bi bi-code-slash"></i>
+                  </div>
+                  <h4>Frontend Dev</h4>
+                  <p>HTML5, CSS3, responsive page layouts, website structure and styling</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
+                  <div class="skill-icon">
+                    <i class="bi bi-hdd-network"></i>
+                  </div>
+                  <h4>Systems &amp; Networks</h4>
+                  <p>Workstation setup, LAN/WLAN support, preventive maintenance</p>
+                </div>
+              </div>
+
+              <div class="journey-timeline" data-aos="fade-up" data-aos-delay="300">
+                <div class="timeline-item">
+                  <div class="year">2021</div>
+                  <div class="description">Began a Diploma in Information Communication Technology at Kenya Coast National Polytechnic</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">2023</div>
+                  <div class="description">IT Attaché at SGS Kenya Limited, Mombasa (August - December)</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">2025</div>
+                  <div class="description">Graduated with a Diploma in ICT (Credit)</div>
+                </div>
+                <div class="timeline-item">
+                  <div class="year">2026</div>
+                  <div class="description">Earned Cisco IT Customer Support Basics certification and began the CodeHack for Beginners programme at Pwani Teknowgalz (October)</div>
+                </div>
+              </div>
+
+              <div class="cta-section" data-aos="fade-up" data-aos-delay="400">
+                <div class="fun-fact">
+                  <span class="emoji">📍</span>
+                  <span class="text">Based in Mombasa, Kenya</span>
+                </div>
+                <div class="action-buttons">
+                  <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                  <a href="assets/Merceline_Ndede_ATS_CV.pdf" class="btn btn-outline" download>Download Resume</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="skills-grid">
+              <div class="row g-4">
+                <div class="col-md-6" data-aos="flip-left" data-aos-delay="200">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-code-slash"></i>
+                      <h3>Frontend Development</h3>
+                    </div>
+                    <div class="skills-animation">
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">HTML5</span>
+                          <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">CSS3</span>
+                          <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Responsive Layouts</span>
+                          <span class="skill-percentage">65%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">JavaScript</span>
+                          <span class="skill-percentage">60%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End Card -->
+                </div>
+
+                <div class="col-md-6" data-aos="flip-left" data-aos-delay="300">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-headset"></i>
+                      <h3>IT Support</h3>
+                    </div>
+                    <div class="skills-animation">
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">End-User Support</span>
+                          <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Hardware &amp; Software Troubleshooting</span>
+                          <span class="skill-percentage">85%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Windows Support</span>
+                          <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End Card -->
+                </div>
+
+                <div class="col-md-6" data-aos="flip-left" data-aos-delay="400">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-git"></i>
+                      <h3>Version Control &amp; Tools</h3>
+                    </div>
+                    <div class="skills-animation">
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Git</span>
+                          <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">GitHub</span>
+                          <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Visual Studio Code</span>
+                          <span class="skill-percentage">75%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End Card -->
+                </div>
+
+                <div class="col-md-6" data-aos="flip-left" data-aos-delay="500">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-hdd-network"></i>
+                      <h3>Systems &amp; Networking</h3>
+                    </div>
+                    <div class="skills-animation">
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Workstation &amp; Hardware Setup</span>
+                          <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">LAN/WLAN Support</span>
+                          <span class="skill-percentage">70%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Preventive Maintenance</span>
+                          <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End Card -->
+                </div>
+
+              </div>
+            </div><!-- End Skills Grid -->
+          </div>
+
+          <div class="col-lg-4">
+            <div class="skills-summary" data-aos="fade-left" data-aos-delay="200">
+              <h3>Professional Expertise</h3>
+              <p>IT support strengths across end-user support, workstation setup, basic networking, preventive maintenance, ICT asset tracking (Asset Tiger), data backups, security updates and technical documentation, alongside frontend development with HTML5, CSS3, JavaScript, Git and GitHub.</p>
+
+              <div class="summary-stats">
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
+                  <div class="stat-circle">
+                    <i class="bi bi-trophy"></i>
+                  </div>
+                  <div class="stat-info">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Professional Certifications</span>
+                  </div>
+                </div>
+
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
+                  <div class="stat-circle">
+                    <i class="bi bi-diagram-3"></i>
+                  </div>
+                  <div class="stat-info">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Frontend Projects</span>
+                  </div>
+                </div>
+
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="500">
+                  <div class="stat-circle">
+                    <i class="bi bi-pc-display"></i>
+                  </div>
+                  <div class="stat-info">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Workstations Patched &amp; Scanned</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="skills-badges" data-aos="fade-up" data-aos-delay="600">
+                <h4>Certifications</h4>
+                <div class="badge-list">
+                  <div class="skill-badge">Google IT Support</div>
+                  <div class="skill-badge">IT Customer Support Basics</div>
+                  <div class="skill-badge">Introduction to Cybersecurity</div>
+                </div>
+              </div>
+
+              <div class="skills-badges" data-aos="fade-up" data-aos-delay="650">
+                <h4>Professional Skills</h4>
+                <div class="badge-list">
+                  <div class="skill-badge">Customer Support</div>
+                  <div class="skill-badge">Communication</div>
+                  <div class="skill-badge">Problem-Solving</div>
+                  <div class="skill-badge">Teamwork</div>
+                  <div class="skill-badge">Task Coordination</div>
+                  <div class="skill-badge">Time Management</div>
+                  <div class="skill-badge">Adaptability</div>
+                  <div class="skill-badge">Attention to Detail</div>
+                </div>
+              </div>
+            </div><!-- End Skills Summary -->
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Skills Section -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Resume</h2>
+        <p>My experience, certifications and education at a glance</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="experience-section">
+              <div class="section-header">
+                <h2><i class="bi bi-briefcase"></i> Experience &amp; Certifications</h2>
+                <p class="section-subtitle">Current frontend training at Pwani Teknowgalz, hands-on IT support experience at SGS Kenya Limited, and professional certifications.</p>
+              </div>
+
+              <div class="experience-cards">
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="250">
+                  <div class="card-header">
+                    <div class="role-info">
+                      <h3>CodeHack for Beginners Trainee - Web Development &amp; Coding</h3>
+                      <h4>Pwani Teknowgalz, Mombasa, Kenya</h4>
+                    </div>
+                    <span class="duration">Oct 2026 - Present</span>
+                  </div>
+                  <div class="card-body">
+                    <p>Structured technical training in frontend web development, programming and foundational software development concepts.</p>
+                    <ul class="achievements">
+                      <li>Using HTML5 to structure web pages, implement semantic elements and create organised website content.</li>
+                      <li>Applying CSS3 to style websites, develop layouts and improve visual presentation and user experience.</li>
+                      <li>Learning JavaScript fundamentals and programming logic to add interactivity and dynamic functionality.</li>
+                      <li>Developing practical websites and completing coding exercises to strengthen frontend capabilities.</li>
+                      <li>Using Git and GitHub for version control, repository management and tracking changes to project files.</li>
+                      <li>Practising debugging and problem-solving to identify and correct coding errors.</li>
+                      <li>Applying web design principles to create visually appealing, user-friendly websites.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="300">
+                  <div class="card-header">
+                    <div class="role-info">
+                      <h3>IT Attaché</h3>
+                      <h4>SGS Kenya Limited, Mombasa, Kenya</h4>
+                    </div>
+                    <span class="duration">Aug 2023 - Dec 2023</span>
+                  </div>
+                  <div class="card-body">
+                    <p>IT attachment supporting end users and maintaining workplace IT systems.</p>
+                    <ul class="achievements">
+                      <li>Provided end-user technical support, resolving hardware malfunctions and software issues, including printer configuration, Outlook/Microsoft 365 setup and operating system recovery.</li>
+                      <li>Assembled, installed and configured computer workstations and peripherals for end users.</li>
+                      <li>Extracted computer hardware hashes for manual import into Microsoft Intune for Windows Autopilot.</li>
+                      <li>Assisted with office network point layout and patching, and troubleshot connectivity issues involving switches and wireless access points.</li>
+                      <li>Conducted preventive maintenance on printers, servers, desktops and laptops.</li>
+                      <li>Maintained ICT asset and software allocation records using Asset Tiger.</li>
+                      <li>Supported routine data backups using external drives and cloud storage, and maintained IT documentation including invoices, delivery notes, job cards and work permits.</li>
+                      <li>Assisted with security patch deployment and weekly full-system scans across more than 20 workstations.</li>
+                      <li>Created a quick-reference guide for common staff IT issues.</li>
+                      <li>Performed hardware upgrades, including SSD installations and RAM upgrades, on office laptops.</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="350">
+                  <div class="card-header">
+                    <div class="role-info">
+                      <h3>Google IT Support</h3>
+                      <h4>Coursera</h4>
+                    </div>
+                    <span class="duration">Certification</span>
+                  </div>
+                  <div class="card-body">
+                    <p>Technical support fundamentals, computer networking, operating systems, system administration and IT security.</p>
+                  </div>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="400">
+                  <div class="card-header">
+                    <div class="role-info">
+                      <h3>IT Customer Support Basics</h3>
+                      <h4>Cisco Networking Academy</h4>
+                    </div>
+                    <span class="duration">July 2026</span>
+                  </div>
+                  <div class="card-body">
+                    <p>User communication, issue troubleshooting, conflict resolution and help desk service methodologies.</p>
+                  </div>
+                </div>
+
+                <div class="experience-card" data-aos="zoom-in" data-aos-delay="500">
+                  <div class="card-header">
+                    <div class="role-info">
+                      <h3>Introduction to Cybersecurity</h3>
+                      <h4>Cisco Networking Academy</h4>
+                    </div>
+                    <span class="duration">January 2024</span>
+                  </div>
+                  <div class="card-body">
+                    <p>Foundational knowledge of cyber threats, malware, data protection and network defence principles.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="education-section">
+              <div class="section-header">
+                <h2><i class="bi bi-mortarboard"></i> Education</h2>
+                <p class="section-subtitle">A Diploma in ICT, plus ongoing frontend training and hands-on website projects.</p>
+              </div>
+
+              <div class="education-timeline">
+                <div class="timeline-track"></div>
+
+                <div class="education-item" data-aos="slide-up" data-aos-delay="300">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content">
+                    <div class="degree-header">
+                      <h3>Diploma in Information Communication Technology (ICT)</h3>
+                      <span class="year">2021 - 2024</span>
+                    </div>
+                    <h4 class="institution">Kenya Coast National Polytechnic, Mombasa, Kenya</h4>
+                    <p>Graduated: 2025 | Grade: Credit. Key areas: computer networking, database systems, system analysis and design, hardware support.</p>
+                  </div>
+                </div>
+
+                <div class="education-item" data-aos="slide-up" data-aos-delay="400">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content">
+                    <div class="degree-header">
+                      <h3>Kenya Certificate of Secondary Education (KCSE)</h3>
+                      <span class="year">2017 - 2020</span>
+                    </div>
+                    <h4 class="institution">Star of the Sea High School, Mombasa, Kenya</h4>
+                    <p>Mean Grade: C Plain</p>
+                  </div>
+                </div>
+
+                <div class="education-item" data-aos="slide-up" data-aos-delay="500">
+                  <div class="timeline-marker"></div>
+                  <div class="education-content">
+                    <div class="degree-header">
+                      <h3>CodeHack for Beginners - Web Development &amp; Coding</h3>
+                      <span class="year">Oct 2026 - Present</span>
+                    </div>
+                    <h4 class="institution">Pwani Teknowgalz, Mombasa, Kenya</h4>
+                    <p>Frontend training with HTML5, CSS3, JavaScript, Git and GitHub, alongside hands-on projects: Pageflix, Celora and Asili Kitchen.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Resume Section -->
+
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Services</h2>
+        <p>What I can help with, from frontend pages to everyday IT support</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <!-- Card 1 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item">
+              <div class="icon">
+                <i class="bi bi-code-slash"></i>
+              </div>
+              <h3>Frontend Development</h3>
+              <p>Responsive page layouts, website structure and styling with HTML5 and CSS3, built with Git, GitHub and Visual Studio Code.</p>
+              <div class="card-links">
+                <a href="#portfolio" class="link-item">
+                  See My Projects
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Card 2 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item">
+              <div class="icon">
+                <i class="bi bi-headset"></i>
+              </div>
+              <h3>End-User IT Support</h3>
+              <p>Hardware and software troubleshooting, printer configuration, email setup and Windows support.</p>
+              <div class="card-links">
+                <a href="service-details.html" class="link-item">
+                  Learn More
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Card 3 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item">
+              <div class="icon">
+                <i class="bi bi-pc-display"></i>
+              </div>
+              <h3>Systems &amp; Hardware</h3>
+              <p>Workstation setup, operating system installation and recovery, SSD and RAM upgrades, and peripheral configuration.</p>
+              <div class="card-links">
+                <a href="service-details.html" class="link-item">
+                  Learn More
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Card 4 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item">
+              <div class="icon">
+                <i class="bi bi-hdd-network"></i>
+              </div>
+              <h3>Networking Support</h3>
+              <p>LAN/WLAN support, network point patching, and basic switch and wireless access point troubleshooting.</p>
+              <div class="card-links">
+                <a href="service-details.html" class="link-item">
+                  Learn More
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Card 5 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item">
+              <div class="icon">
+                <i class="bi bi-gear"></i>
+              </div>
+              <h3>IT Operations</h3>
+              <p>Preventive maintenance, ICT asset tracking (Asset Tiger), data backups, security updates and technical documentation.</p>
+              <div class="card-links">
+                <a href="service-details.html" class="link-item">
+                  Learn More
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+          <!-- Card 6 -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item">
+              <div class="icon">
+                <i class="bi bi-people"></i>
+              </div>
+              <h3>Professional Skills</h3>
+              <p>Customer support, communication, problem-solving, teamwork and task coordination.</p>
+              <div class="card-links">
+                <a href="service-details.html" class="link-item">
+                  Learn More
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Portfolio</h2>
+        <p>Personal frontend projects built with HTML, CSS and JavaScript</p>
+      </div><!-- End Section Title -->
+
+      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="200">
+            <li data-filter="*" class="filter-active">
+              <i class="bi bi-grid-3x3"></i> All Projects
+            </li>
+            <li data-filter=".filter-books">
+              Books &amp; Media
+            </li>
+            <li data-filter=".filter-skincare">
+              Skincare
+            </li>
+            <li data-filter=".filter-restaurant">
+              Restaurant
+            </li>
+          </ul>
+
+          <div class="row g-4 isotope-container" data-aos="fade-up" data-aos-delay="300">
+
+            <div class="col-xl-4 col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <article class="portfolio-entry">
+                <figure class="entry-image">
+                  <img src="assets/img/portfolio/portfolio-7.webp" class="img-fluid" alt="Pageflix project preview" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Frontend Project</div>
+                      <h3 class="entry-title">Pageflix</h3>
+                      <div class="entry-links">
+                        <a href="assets/img/portfolio/portfolio-7.webp" class="glightbox" data-gallery="portfolio-gallery-books" data-glightbox="title: Pageflix; description: A website concept featuring books, movies and stories.">
+                          <i class="bi bi-arrows-angle-expand"></i>
+                        </a>
+                        <a href="portfolio-details.html">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-4 col-lg-4 col-md-6 portfolio-item isotope-item filter-skincare">
+              <article class="portfolio-entry">
+                <figure class="entry-image">
+                  <img src="assets/img/portfolio/portfolio-1.webp" class="img-fluid" alt="Celora project preview" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Frontend Project</div>
+                      <h3 class="entry-title">Celora</h3>
+                      <div class="entry-links">
+                        <a href="assets/img/portfolio/portfolio-1.webp" class="glightbox" data-gallery="portfolio-gallery-skincare" data-glightbox="title: Celora; description: A skincare website concept with product-focused page sections.">
+                          <i class="bi bi-arrows-angle-expand"></i>
+                        </a>
+                        <a href="portfolio-celora.html">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-xl-4 col-lg-4 col-md-6 portfolio-item isotope-item filter-restaurant">
+              <article class="portfolio-entry">
+                <figure class="entry-image">
+                  <img src="assets/img/portfolio/portfolio-5.webp" class="img-fluid" alt="Asili Kitchen project preview" loading="lazy">
+                  <div class="entry-overlay">
+                    <div class="overlay-content">
+                      <div class="entry-meta">Frontend Project</div>
+                      <h3 class="entry-title">Asili Kitchen</h3>
+                      <div class="entry-links">
+                        <a href="assets/img/portfolio/portfolio-5.webp" class="glightbox" data-gallery="portfolio-gallery-restaurant" data-glightbox="title: Asili Kitchen; description: A Kenyan restaurant website concept with a business-style web presence.">
+                          <i class="bi bi-arrows-angle-expand"></i>
+                        </a>
+                        <a href="portfolio-asili-kitchen.html">
+                          <i class="bi bi-arrow-right"></i>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </figure>
+              </article>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Referees</h2>
+        <p>People who can speak to my work and studies</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-12">
+            <div class="critic-reviews" data-aos="fade-up" data-aos-delay="300">
+              <div class="row">
+                <div class="col-md-4">
+                  <div class="critic-review">
+                    <div class="review-quote">"</div>
+                    <p>Head of Department, Computing and Informatics - Kenya Coast National Polytechnic, Mombasa</p>
+                    <div class="critic-info">
+                      <div class="critic-name">Mr. Patrick Menya</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="critic-review">
+                    <div class="review-quote">"</div>
+                    <p>IT Manager - SGS Kenya Limited, Mombasa</p>
+                    <div class="critic-info">
+                      <div class="critic-name">Mr. Fahad Ahmed</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="critic-review">
+                    <div class="review-quote">"</div>
+                    <p>ICT Lecturer - Kenya Coast National Polytechnic, Mombasa</p>
+                    <div class="critic-info">
+                      <div class="critic-name">Ms. Jasmine Achieng</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonials-container">
+              <h3 class="highlights-heading" data-aos="fade-up">Highlights from my IT attachment</h3>
+              <div class="swiper testimonials-slider init-swiper" data-aos="fade-up" data-aos-delay="400">
+                <script type="application/json" class="swiper-config">
+                  {
+                    "loop": true,
+                    "speed": 600,
+                    "autoplay": {
+                      "delay": 5000
+                    },
+                    "slidesPerView": 1,
+                    "spaceBetween": 30,
+                    "pagination": {
+                      "el": ".swiper-pagination",
+                      "type": "bullets",
+                      "clickable": true
+                    },
+                    "breakpoints": {
+                      "768": {
+                        "slidesPerView": 2
+                      },
+                      "992": {
+                        "slidesPerView": 3
+                      }
+                    }
+                  }
+                </script>
+
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="stars">
+                        <i class="bi bi-windows hl-icon"></i>
+                      </div>
+                      <p>
+                        Extracted computer hardware hashes for manual import into Microsoft Intune for Windows Autopilot.
+                      </p>
+                      <div class="testimonial-profile">
+                        <i class="bi bi-building profile-icon"></i>
+                        <div>
+                          <h3>SGS Kenya Limited</h3>
+                          <h4>IT Attaché, 2023</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End item -->
+
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="stars">
+                        <i class="bi bi-shield-check hl-icon"></i>
+                      </div>
+                      <p>
+                        Assisted with security patch deployment and weekly full-system scans across more than 20 workstations.
+                      </p>
+                      <div class="testimonial-profile">
+                        <i class="bi bi-building profile-icon"></i>
+                        <div>
+                          <h3>SGS Kenya Limited</h3>
+                          <h4>IT Attaché, 2023</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End item -->
+
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="stars">
+                        <i class="bi bi-journal-text hl-icon"></i>
+                      </div>
+                      <p>
+                        Created a quick-reference guide for common staff IT issues.
+                      </p>
+                      <div class="testimonial-profile">
+                        <i class="bi bi-building profile-icon"></i>
+                        <div>
+                          <h3>SGS Kenya Limited</h3>
+                          <h4>IT Attaché, 2023</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End item -->
+
+                  <div class="swiper-slide">
+                    <div class="testimonial-item">
+                      <div class="stars">
+                        <i class="bi bi-memory hl-icon"></i>
+                      </div>
+                      <p>
+                        Performed hardware upgrades, including SSD installations and RAM upgrades, on office laptops.
+                      </p>
+                      <div class="testimonial-profile">
+                        <i class="bi bi-building profile-icon"></i>
+                        <div>
+                          <h3>SGS Kenya Limited</h3>
+                          <h4>IT Attaché, 2023</h4>
+                        </div>
+                      </div>
+                    </div>
+                  </div><!-- End item -->
+
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12 text-center" data-aos="fade-up">
+            <div class="overall-rating">
+              <div class="rating-number">3</div>
+              <p>Professional certifications</p>
+              <div class="rating-platforms">
+                <span>Google IT Support</span>
+                <span>IT Customer Support Basics</span>
+                <span>Introduction to Cybersecurity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Testimonials Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Frequently Asked Questions</h2>
+        <p>A few quick answers about my background and what I'm looking for</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active">
+                <h3>What kind of opportunities are you looking for?</h3>
+                <div class="faq-content">
+                  <p>Roles that combine IT support strengths with frontend development. I am currently training in the CodeHack for Beginners programme at Pwani Teknowgalz while drawing on my hands-on IT support experience.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>What IT support experience do you have?</h3>
+                <div class="faq-content">
+                  <p>During my IT attachment at SGS Kenya Limited (August - December 2023) I provided end-user support, assembled and configured workstations, supported office networking, carried out preventive maintenance and maintained ICT asset records in Asset Tiger.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Which frontend technologies do you use?</h3>
+                <div class="faq-content">
+                  <p>HTML5 and CSS3 for page structure, responsive layouts and styling, JavaScript fundamentals for interactivity, and Git, GitHub and Visual Studio Code for version control and development.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>What projects have you built?</h3>
+                <div class="faq-content">
+                  <p>Three personal frontend projects: Pageflix (books, movies and stories), Celora (skincare) and Asili Kitchen (a Kenyan restaurant concept).</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Which certifications do you hold?</h3>
+                <div class="faq-content">
+                  <p>Google IT Support (Coursera), plus two from Cisco Networking Academy: IT Customer Support Basics (July 2026) and Introduction to Cybersecurity (January 2024).</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>How can I contact you?</h3>
+                <div class="faq-content">
+                  <p>I am based in Mombasa, Kenya. Email mercelinendede@gmail.com, call 0704 219 473, or connect with me on LinkedIn and GitHub.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title">
+        <h2>Contact</h2>
+        <p>Let's talk about IT support and frontend opportunities</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5">
+            <div class="info-box" data-aos="fade-up" data-aos-delay="200">
+              <h3>Contact Info</h3>
+              <p>Open to opportunities that combine IT support strengths with frontend development.</p>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon-box">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="content">
+                  <h4>Location</h4>
+                  <p>Mombasa, Kenya</p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon-box">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="content">
+                  <h4>Phone Number</h4>
+                  <p><a href="tel:+254704219473">0704 219 473</a></p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="icon-box">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="content">
+                  <h4>Email Address</h4>
+                  <p><a href="mailto:mercelinendede@gmail.com">mercelinendede@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="600">
+                <div class="icon-box">
+                  <i class="bi bi-link-45deg"></i>
+                </div>
+                <div class="content">
+                  <h4>Online</h4>
+                  <p><a href="https://github.com/ndedecodes" target="_blank" rel="noopener">GitHub: ndedecodes</a></p>
+                  <p><a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" target="_blank" rel="noopener">LinkedIn: Merceline Ndede</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
+              <h3>Get In Touch</h3>
+              <p>Write your message below and it will open in your email app, addressed to me.</p>
+
+              <form action="mailto:mercelinendede@gmail.com" method="post" enctype="text/plain" data-aos="fade-up" data-aos-delay="200">
+                <div class="row gy-4">
+
+                  <div class="col-md-6">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  </div>
+
+                  <div class="col-md-6 ">
+                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  </div>
+
+                  <div class="col-12">
+                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  </div>
+
+                  <div class="col-12">
+                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn">Send Message</button>
+                  </div>
+
+                </div>
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Merceline Ndede</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://github.com/ndedecodes" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <script>
+    /* Apply saved or system theme before first paint to avoid a flash */
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-bs-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+
+  <title>IT Support &amp; Systems - Merceline Ndede</title>
+  <meta name="description" content="End-user IT support, workstation setup, networking support and IT operations experience from an IT attachment at SGS Kenya Limited.">
+  <meta name="keywords" content="Merceline Ndede, ICT professional, frontend developer, IT support, HTML, CSS, JavaScript, Git, GitHub, Mombasa, Kenya">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png?v=2" rel="icon">
+  <link href="assets/img/apple-touch-icon.png?v=2" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Quicksand:wght@300;400;500;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+</head>
+
+<body class="service-details-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+      </a>
+
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle dark mode">
+        <i class="bi bi-moon-stars-fill"></i>
+      </button>
+
+      <nav id="navmenu" class="navmenu">
+
+        <div class="profile-img">
+          <img src="assets/img/profile/profile-square-1.webp" alt="Merceline Ndede" class="img-fluid rounded-circle">
+        </div>
+
+        <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+          <img src="assets/img/logo-light.png" alt="Merceline Ndede logo" class="site-logo">
+        </a>
+
+        <div class="social-links text-center">
+          <a href="https://github.com/ndedecodes" class="github" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" class="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#resume">Resume</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li class="dropdown"><a href="#"><span>More</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="index.html#skills">Skills</a></li>
+              <li><a href="index.html#skills">Certifications</a></li>
+              <li class="dropdown"><a href="#"><span>Connect</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                <ul>
+                  <li><a href="https://github.com/ndedecodes" target="_blank" rel="noopener">GitHub</a></li>
+                  <li><a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" target="_blank" rel="noopener">LinkedIn</a></li>
+                  <li><a href="mailto:mercelinendede@gmail.com">Email</a></li>
+                  <li><a href="tel:+254704219473">Phone</a></li>
+                  <li><a href="index.htmlassets/Merceline_Ndede_ATS_CV.pdf" download>Download CV</a></li>
+                </ul>
+              </li>
+              <li><a href="index.html#testimonials">Referees</a></li>
+              <li><a href="index.html#faq">FAQ</a></li>
+            </ul>
+          </li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title light-background">
+      <div class="container d-lg-flex justify-content-between align-items-center">
+        <h1 class="mb-2 mb-lg-0">IT Support &amp; Systems</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">IT Support &amp; Systems</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Service Details Section -->
+    <section id="service-details" class="service-details section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5">
+
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-hero">
+              <img src="assets/img/services/services-7.webp" alt="" class="img-fluid">
+              <div class="service-badge">
+                <span>Hands-on Experience</span>
+              </div>
+            </div>
+
+            <div class="service-content">
+              <div class="service-header">
+                <h2>End-User IT Support &amp; Systems Maintenance</h2>
+                <p class="service-intro">Practical experience supporting end users and maintaining workplace IT systems at SGS Kenya Limited, covering troubleshooting, workstation setup, basic networking, preventive maintenance, asset tracking and documentation.</p>
+              </div>
+
+              <div class="service-features">
+                <h4>What I Can Help With</h4>
+                <div class="row gy-3">
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <div class="feature-icon">
+                        <i class="bi bi-tools"></i>
+                      </div>
+                      <div class="feature-content">
+                        <h5>Troubleshooting</h5>
+                        <p>Hardware and software issues, printers, email and Windows support</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <div class="feature-icon">
+                        <i class="bi bi-pc-display"></i>
+                      </div>
+                      <div class="feature-content">
+                        <h5>Workstation Setup</h5>
+                        <p>Assembly, installation, configuration and OS recovery</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <div class="feature-icon">
+                        <i class="bi bi-hdd-network"></i>
+                      </div>
+                      <div class="feature-content">
+                        <h5>Network Support</h5>
+                        <p>Network point patching, switches and wireless access points</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="feature-item">
+                      <div class="feature-icon">
+                        <i class="bi bi-gear"></i>
+                      </div>
+                      <div class="feature-content">
+                        <h5>Preventive Maintenance</h5>
+                        <p>Servers, desktops, laptops, printers, backups and security updates</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-process">
+                <h4>How I Work</h4>
+                <div class="process-steps">
+                  <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                      <h5>Understand the issue</h5>
+                      <p>Listen to the user, communicate clearly and gather the details of the hardware, software or connectivity problem.</p>
+                    </div>
+                  </div>
+                  <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                      <h5>Troubleshoot</h5>
+                      <p>Work through the likely causes step by step, from devices and settings to cabling, switches and wireless access points.</p>
+                    </div>
+                  </div>
+                  <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                      <h5>Resolve &amp; configure</h5>
+                      <p>Fix, upgrade or set up the equipment, whether that is a printer, Microsoft 365 account, SSD, RAM or a full workstation.</p>
+                    </div>
+                  </div>
+                  <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                      <h5>Document &amp; prevent</h5>
+                      <p>Record the work in IT documentation and quick-reference guides, and keep systems healthy with preventive maintenance.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="service-gallery" data-aos="fade-up" data-aos-delay="300">
+                <h4>Tools &amp; Systems</h4>
+                <div class="row gy-3">
+                  <div class="col-md-4">
+                    <img src="assets/img/services/services-2.webp" alt="" class="img-fluid rounded">
+                  </div>
+                  <div class="col-md-4">
+                    <img src="assets/img/services/services-8.webp" alt="" class="img-fluid rounded">
+                  </div>
+                  <div class="col-md-4">
+                    <img src="assets/img/services/services-11.webp" alt="" class="img-fluid rounded">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-sidebar">
+
+              <div class="service-menu">
+                <h4>My Services</h4>
+                <div class="menu-list">
+                  <a href="index.html#portfolio" class="menu-item">
+                    <i class="bi bi-arrow-right"></i>
+                    <span>Frontend Development</span>
+                  </a>
+                  <a href="service-details.html" class="menu-item">
+                    <i class="bi bi-arrow-right"></i>
+                    <span>End-User IT Support</span>
+                  </a>
+                  <a href="service-details.html" class="menu-item">
+                    <i class="bi bi-arrow-right"></i>
+                    <span>Systems &amp; Hardware</span>
+                  </a>
+                  <a href="service-details.html" class="menu-item">
+                    <i class="bi bi-arrow-right"></i>
+                    <span>Networking Support</span>
+                  </a>
+                  <a href="service-details.html" class="menu-item">
+                    <i class="bi bi-arrow-right"></i>
+                    <span>IT Operations</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="service-info">
+                <h4>At a Glance</h4>
+                <div class="info-list">
+                  <div class="info-item">
+                    <span class="info-label">Experience:</span>
+                    <span class="info-value">IT attachment, Aug - Dec 2023</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Where:</span>
+                    <span class="info-value">SGS Kenya Limited, Mombasa</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Tools:</span>
+                    <span class="info-value">Intune, Asset Tiger, Microsoft 365</span>
+                  </div>
+                  <div class="info-item">
+                    <span class="info-label">Scope:</span>
+                    <span class="info-value">20+ workstations patched &amp; scanned</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-card">
+                <div class="contact-content">
+                  <h4>Get in Touch</h4>
+                  <p>Looking for IT support skills with a frontend mindset? Let's talk.</p>
+                  <div class="contact-info">
+                    <div class="contact-item">
+                      <i class="bi bi-telephone"></i>
+                      <span>0704 219 473</span>
+                    </div>
+                    <div class="contact-item">
+                      <i class="bi bi-envelope"></i>
+                      <span>mercelinendede@gmail.com</span>
+                    </div>
+                  </div>
+                  <a href="mailto:mercelinendede@gmail.com" class="btn btn-primary">Email Me</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Service Details Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">Merceline Ndede</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://github.com/ndedecodes" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://www.linkedin.com/in/merceline-ndede-6553202a1/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
