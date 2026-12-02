@@ -139,6 +139,8 @@ h6 {
   transition: 0.3s;
   width: 300px;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .navmenu .profile-img img {
@@ -201,6 +203,11 @@ h6 {
   overflow-y: auto;
   transition: 0.3s;
   z-index: 998;
+}
+
+.navmenu > ul {
+  flex: 1;
+  min-height: 0;
 }
 
 .navmenu a,
